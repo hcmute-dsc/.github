@@ -1,6 +1,6 @@
 # hcmute-dsc/.github
 
-Repo đặc biệt của tổ chức GitHub **HCMUTE Developer Student Club** ([hcmute-dsc](https://github.com/hcmute-dsc)).
+Repo đặc biệt của tổ chức GitHub **HCM-UTE Developer Student Club** ([hcmute-dsc](https://github.com/hcmute-dsc)).
 
 | File | Dùng để |
 | --- | --- |
